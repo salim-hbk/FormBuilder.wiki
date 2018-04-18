@@ -63,7 +63,7 @@ lVFormContainer:=> Is Linear layout
 
 Gradle support:
 
-Project level:
+Add it in your root build.gradle at the end of repositories:
 
 	allprojects {
 		repositories {
@@ -71,13 +71,9 @@ Project level:
 			maven { url 'https://jitpack.io' }
 		}
 	}
+Step 2. Add the dependency
 
-
-
-
-Module level:
-dependencies {
+	dependencies {
 	        compile 'com.github.salim-hbk:FormBuilder:v0.1'
 	}
-
 
